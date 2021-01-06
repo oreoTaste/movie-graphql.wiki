@@ -9,7 +9,7 @@ $ npm i graphql-yoga
 
 #### 설치
 ``` 
-$ npm i nodemon -g
+$ npm i nodemon -D
 ```
 #### 적용
 ``` 
@@ -18,3 +18,12 @@ package.json에서..script 추가
   "start": "nodemon"
 },
 ```
+### 2. babel
+#### 코드를 해석해서 (이전스타일의 코드 등으로) 변환해줌
+#### 설치
+```
+npm i @babel/cli -D
+npm i @babel/core -D
+npm i @babel/node -D
+npm i @babel/preset-env -D
+````
