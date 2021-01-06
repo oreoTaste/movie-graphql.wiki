@@ -26,4 +26,16 @@ npm i @babel/cli -D
 npm i @babel/core -D
 npm i @babel/node -D
 npm i @babel/preset-env -D
-````
+```
+#### 적용
+```
+package.json에서..script 추가
+"scripts": {
+  "start": "nodemon --exec babel-node index.js"
+},
+
+.babelrc에서 환경설정 추가
+{
+    "presets": ["@babel/preset-env"]
+}
+```
